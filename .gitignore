@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+
+# Folders
+detritus/
+bootdev/
+# Envs
+.venv/
+venv/
+.env
+
+# Tools
+.coverage
+dist/
+build/
+.cache/
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+
+# uv / pip
+uv.lock
+pip-wheel-metadata/
+
+# OS
+.DS_Store
+Thumbs.db
